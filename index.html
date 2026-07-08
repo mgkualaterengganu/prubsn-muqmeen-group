@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PRUVenture Careers</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f9fb;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#001f3f,#0074D9);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.logo{
+    width:120px;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#ffcc00;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#0074D9;
+}
+
+.highlight{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+}
+
+.form{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#0074D9;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:600px){
+    header h1{
+        font-size:30px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+
+<header>
+
+<!-- Tukar logo URL di bawah -->
+<img class="logo" src="logo.png" alt="Company Logo">
+
+<h1>Bina Kerjaya Bersama Kami</h1>
+
+<p>
+Sertai perjalanan PRUVenture dan bina masa depan yang lebih bermakna.
+</p>
+
+<a class="btn" href="#apply">
+Mohon Sekarang
+</a>
+
+</header>
+
+
+
+<section>
+
+<div class="title">
+<h2>Kenapa Sertai Kami?</h2>
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+<h3>Pendapatan Menarik</h3>
+<p>
+Peluang membina income berdasarkan prestasi dan usaha anda.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Latihan Profesional</h3>
+<p>
+Dibimbing dengan sistem latihan dan sokongan berterusan.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Masa Fleksibel</h3>
+<p>
+Susun kerjaya mengikut gaya hidup dan matlamat anda.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section class="highlight">
+
+<h2>Adakah Anda Bersedia?</h2>
+
+<p style="margin-top:20px">
+Jika anda ingin berkembang, belajar dan membantu masyarakat,
+kami mencari individu seperti anda.
+</p>
+
+</section>
+
+
+
+
+<section id="apply">
+
+<div class="title">
+<h2>Borang Minat</h2>
+</div>
+
+
+<div class="form">
+
+<input type="text" placeholder="Nama Penuh">
+
+<input type="tel" placeholder="No Telefon">
+
+<input type="email" placeholder="Email">
+
+
+<textarea rows="5" placeholder="Kenapa anda berminat?"></textarea>
+
+
+<button>
+Hantar Permohonan
+</button>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 PRUVenture Careers | All Rights Reserved
+</p>
+
+</footer>
+
+
+</body>
+</html>
